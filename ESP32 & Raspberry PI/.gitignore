@@ -1,0 +1,19 @@
+# Secrets
+.env
+*.env
+secrets.h
+config.local.*
+login.zip
+
+# PlatformIO
+.pio/
+
+# VS Code
+.vscode/
+
+# Build outputs
+*.elf
+*.bin
+*.hex
+*.map
+build/

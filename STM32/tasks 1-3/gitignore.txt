@@ -1,0 +1,30 @@
+# STM32CubeIDE
+.settings/
+Debug/
+Release/
+*.launch
+
+# IDE configuration
+*.mxproject
+*.project
+*.cproject
+
+# Build artifacts
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+*.d
+
+# Backup files
+*~
+*.swp
+*.bak
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# VSCode (if used)
+.vscode/
